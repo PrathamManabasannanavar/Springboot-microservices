@@ -1,0 +1,59 @@
+2026-12-26 13:30:34.757: [INFO] CurrentProfilePath: D:\temp4\microservices-test\api_gateway\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-26 13:30:34.757: [INFO] Profiles total count: 1
+2026-12-26 13:30:34.757: [INFO] Profile: name=Profile 1 path=D:\temp4\microservices-test\api_gateway\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=null
+2026-12-26 13:30:34.757: [INFO] LastUsedProfileDir: D:\temp4\microservices-test\api_gateway\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-26 13:30:34.757: [INFO] OnDoneLoading sync enabled: 0
+2026-12-26 13:30:34.757: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-26 13:30:34.757: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-26 13:30:34.757: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-26 13:30:38.210: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-26 13:32:20.381: [INFO] CurrentProfilePath: D:\temp4\microservices-test\api_gateway\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-26 13:32:20.381: [INFO] Profiles total count: 1
+2026-12-26 13:32:20.381: [INFO] Profile: name=Profile 1 path=D:\temp4\microservices-test\api_gateway\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-26T13:30:35.312Z
+2026-12-26 13:32:20.381: [INFO] LastUsedProfileDir: D:\temp4\microservices-test\api_gateway\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-26 13:32:20.381: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\temp4\microservices-test\api_gateway\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-26T13:30:35.312Z
+2026-12-26 13:32:20.381: [INFO] OnDoneLoading sync enabled: 0
+2026-12-26 13:32:20.381: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-26 13:32:20.381: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-26 13:32:20.381: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-26 13:32:23.332: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-26 13:36:09.482: [INFO] CurrentProfilePath: D:\temp4\microservices-test\api_gateway\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-26 13:36:09.482: [INFO] Profiles total count: 1
+2026-12-26 13:36:09.482: [INFO] Profile: name=Profile 1 path=D:\temp4\microservices-test\api_gateway\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-26T13:30:35.312Z
+2026-12-26 13:36:09.482: [INFO] LastUsedProfileDir: D:\temp4\microservices-test\api_gateway\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-26 13:36:09.482: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\temp4\microservices-test\api_gateway\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-26T13:30:35.312Z
+2026-12-26 13:36:09.482: [INFO] OnDoneLoading sync enabled: 0
+2026-12-26 13:36:09.482: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-26 13:36:09.482: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-26 13:36:09.482: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-26 14:08:48.977: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-26 14:13:12.661: [INFO] CurrentProfilePath: D:\temp4\microservices-test\api_gateway\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-26 14:13:12.661: [INFO] Profiles total count: 1
+2026-12-26 14:13:12.661: [INFO] Profile: name=Profile 1 path=D:\temp4\microservices-test\api_gateway\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-26T13:30:35.312Z
+2026-12-26 14:13:12.661: [INFO] LastUsedProfileDir: D:\temp4\microservices-test\api_gateway\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-26 14:13:12.661: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\temp4\microservices-test\api_gateway\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-26T13:30:35.312Z
+2026-12-26 14:13:12.661: [INFO] OnDoneLoading sync enabled: 0
+2026-12-26 14:13:12.661: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-26 14:13:12.661: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-26 14:13:12.661: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-26 14:26:30.647: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-26 14:26:30.733: [INFO] CurrentProfilePath: D:\temp4\microservices-test\api_gateway\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-26 14:26:30.733: [INFO] Profiles total count: 1
+2026-12-26 14:26:30.733: [INFO] Profile: name=Profile 1 path=D:\temp4\microservices-test\api_gateway\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-26T13:30:35.312Z
+2026-12-26 14:26:30.733: [INFO] LastUsedProfileDir: D:\temp4\microservices-test\api_gateway\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-26 14:26:30.733: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\temp4\microservices-test\api_gateway\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-26T13:30:35.312Z
+2026-12-26 14:26:30.733: [INFO] OnDoneLoading sync enabled: 0
+2026-12-26 14:26:30.733: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-26 14:26:30.733: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-26 14:26:30.733: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-26 14:52:28.561: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-26 14:52:28.636: [INFO] CurrentProfilePath: D:\temp4\microservices-test\api_gateway\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-26 14:52:28.636: [INFO] Profiles total count: 1
+2026-12-26 14:52:28.636: [INFO] Profile: name=Profile 1 path=D:\temp4\microservices-test\api_gateway\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-26T13:30:35.312Z
+2026-12-26 14:52:28.636: [INFO] LastUsedProfileDir: D:\temp4\microservices-test\api_gateway\.metadata\.plugins\org.eclipse.swt\EBWebView\Default
+2026-12-26 14:52:28.636: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=D:\temp4\microservices-test\api_gateway\.metadata\.plugins\org.eclipse.swt\EBWebView\Default lastActive=2026-12-26T13:30:35.312Z
+2026-12-26 14:52:28.636: [INFO] OnDoneLoading sync enabled: 0
+2026-12-26 14:52:28.636: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-12-26 14:52:28.636: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-12-26 14:52:28.636: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-12-26 15:30:54.416: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1

@@ -1,0 +1,32 @@
+package com.pratham.product.controller;
+
+import java.util.List;
+
+import org.springframework.http.ResponseEntity;
+import org.springframework.stereotype.Controller;
+
+import com.pratham.product.dao.ProductDao;
+import com.pratham.product.services.ProductService;
+
+import lombok.RequiredArgsConstructor;
+
+
+@Controller
+@RequiredArgsConstructor
+public class ProductController {
+	ProductService productService;
+	
+	public ResponseEntity<List<ProductDao>> getProducts(){
+		try {
+			List<ProductDao> products = productService.getProducts(); 
+			
+			return ResponseEntity
+					.status(201)
+					.body(products);			
+		}catch(Exception e) {
+			return ResponseEntity
+					.status(400)
+					.body(null);
+		}
+	}
+}

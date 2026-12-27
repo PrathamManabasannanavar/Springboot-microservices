@@ -1,0 +1,24 @@
+package com.pratham.product.services;
+
+import java.util.List;
+
+import org.springframework.stereotype.Service;
+
+import com.pratham.product.dao.ProductDao;
+import com.pratham.product.repository.ProductRepository;
+
+import lombok.Data;
+
+@Service
+@Data
+public class ProductService {
+	
+	ProductRepository productRepo;
+	
+	public List<ProductDao> getProducts() throws Exception{
+		return productRepo
+				.findAll();
+	}
+	
+
+}
